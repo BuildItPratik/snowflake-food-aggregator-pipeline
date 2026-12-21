@@ -2,7 +2,7 @@ name: Two-Days-48Hrs-File-Upload
 
 on:
   schedule:
-    - cron: '45 * * * *'   # runs at 45th minute every hour
+    - cron: '52 * * * *'   # runs at 45th minute every hour
   workflow_dispatch:
 
 jobs:
